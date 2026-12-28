@@ -1,0 +1,19 @@
+# Lake build output and packages
+.lake/
+
+# Editors and operating systems
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.orig
+*.rej
+
+# Local tool settings
+.claude/

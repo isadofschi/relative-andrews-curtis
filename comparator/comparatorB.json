@@ -1,0 +1,6 @@
+{
+  "challenge_module": "ChallengeB",
+  "solution_module": "SolutionB",
+  "theorem_names": ["RelativeAC.theoremB", "RelativeAC.not_generalizedAC"],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}

@@ -1,0 +1,32 @@
+name = "RelativeAC"
+defaultTargets = ["RelativeAC"]
+# Mathlib and TauCeti are module-system packages; without this, Lake warns once per import per
+# dependent job.
+allowNonModules = true
+
+# Mathlib comes transitively, at the revision pinned by TauCeti.
+[[require]]
+name = "TauCeti"
+git = "https://github.com/TauCetiProject/TauCeti"
+rev = "352ad0f9ef3c32897803a9a5485c3d714919d2a0"
+
+[[lean_lib]]
+name = "RelativeAC"
+
+# The comparator (see README): the challenges state the theorems against Mathlib only, with `sorry`;
+# the solutions import the project.
+[[lean_lib]]
+name = "ChallengeA"
+srcDir = "comparator"
+
+[[lean_lib]]
+name = "ChallengeB"
+srcDir = "comparator"
+
+[[lean_lib]]
+name = "SolutionA"
+srcDir = "comparator"
+
+[[lean_lib]]
+name = "SolutionB"
+srcDir = "comparator"

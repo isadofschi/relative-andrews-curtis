@@ -1,0 +1,5 @@
+'RelativeAC.theoremA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelativeAC.theoremA_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelativeAC.theoremB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelativeAC.not_generalizedAC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelativeAC.acEquivalent_of_deforms' depends on axioms: [propext, Classical.choice, Quot.sound]
