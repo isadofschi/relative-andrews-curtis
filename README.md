@@ -1,6 +1,6 @@
-# The relative Andrews–Curtis conjecture, in Lean 4
+# Counterexamples to the relative Andrews–Curtis conjecture
 
-Lean 4 formalization of the main results of [SC26]. Let
+Lean 4 formalization of the main results of [[SC26]](https://arxiv.org/abs/2612.45227). Let
 
 > 𝒢 = ⟨a, b | U(a,b) = b⟩ ∗ ⟨c, d | U(c,d) = d⟩, where U(x,y) = xyx⁻¹y⁻¹xy⁻¹x⁻¹yx,
 
@@ -52,7 +52,9 @@ and the corollary, and state these with `sorry`.
   lake build ChallengeA SolutionA ChallengeB SolutionB
   lake env lean --run comparator/CheckStatements.lean
   ```
-- [Comparator](https://github.com/leanprover/comparator) also replays the proofs in the kernel. It needs a sandbox (bubblewrap):
+- [Comparator](https://github.com/leanprover/comparator) also replays the proofs in the kernel. Run it on a fresh clone, after
+  fetching the two caches (see Building) and before `lake build`. It builds in a sandbox: macOS provides one, on Linux install
+  `bubblewrap`.
   ```sh
   lake comparator --config comparator/comparatorA.json
   lake comparator --config comparator/comparatorB.json
@@ -62,11 +64,11 @@ and the corollary, and state these with `sorry`.
 ## Building
 
 The project uses the Lean version in `lean-toolchain` and depends on TauCeti, which brings Mathlib. Fetch both caches before
-building; never compile Mathlib or TauCeti from source:
+building; never compile Mathlib or TauCeti from source.
 
 ```sh
 lake exe cache get                     # Mathlib
-(cd .lake/packages/TauCeti && bash scripts/lake-cache-get.sh .)   # TauCeti
+lake cache get --package=TauCeti       # TauCeti
 lake build
 lake env lean scripts/Axioms.lean      # compare with scripts/Axioms.expected.txt
 ```
@@ -81,5 +83,5 @@ Released under the Apache 2.0 license, see `LICENSE`.
 
 ## References
 
-- [SC26] I. Sadofschi Costa, *Counterexamples to the relative Andrews–Curtis conjecture*, 2026.
-- [BLM] A. V. Borovik, A. Lubotzky, A. G. Myasnikov, *The finitary Andrews–Curtis conjecture*, arXiv:1103.1295.
+- [SC26] I. Sadofschi Costa, *Counterexamples to the relative Andrews–Curtis conjecture*, [arXiv:2612.45227](https://arxiv.org/abs/2612.45227), 2026.
+- [BLM] A. V. Borovik, A. Lubotzky, A. G. Myasnikov, *The finitary Andrews–Curtis conjecture*, [arXiv:1103.1295](https://arxiv.org/abs/1103.1295).

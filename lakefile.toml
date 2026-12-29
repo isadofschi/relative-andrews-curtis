@@ -8,7 +8,7 @@ allowNonModules = true
 [[require]]
 name = "TauCeti"
 git = "https://github.com/TauCetiProject/TauCeti"
-rev = "352ad0f9ef3c32897803a9a5485c3d714919d2a0"
+rev = "main-2026-12-20"
 
 [[lean_lib]]
 name = "RelativeAC"
